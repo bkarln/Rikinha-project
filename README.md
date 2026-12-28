@@ -2,6 +2,8 @@
 
 Site institucional da JR Consulting: consultoria e compras internacionais, com foco em importação da China.
 
+Site publicado: [https://bkarln.github.io/Rikinha-project/](https://bkarln.github.io/Rikinha-project/)
+
 ## Como rodar
 
 Requisitos: Node.js 22 ou superior.
